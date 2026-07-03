@@ -1,0 +1,71 @@
+# =============================================================================
+# .gitignore — Campus Placement Portal
+# =============================================================================
+#
+# Git ignores files and directories listed here.
+# They will NOT be tracked, committed, or pushed to GitHub.
+#
+# WHY IS THIS CRITICAL?
+#   • application.properties contains DB credentials (never commit!)
+#   • target/ contains compiled bytecode (reproducible, no point tracking)
+#   • IDE files (.idea, *.iml) are user-specific (vary per machine)
+#   • Uploaded files (resumes) should not be in version control
+# =============================================================================
+
+# ─── Maven Build Output ──────────────────────────────────────────────────────
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# ─── IntelliJ IDEA ───────────────────────────────────────────────────────────
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# ─── Eclipse ─────────────────────────────────────────────────────────────────
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# ─── VS Code ─────────────────────────────────────────────────────────────────
+.vscode/
+
+# ─── Operating System Files ──────────────────────────────────────────────────
+.DS_Store          # macOS Finder metadata
+Thumbs.db          # Windows thumbnail cache
+desktop.ini        # Windows folder settings
+
+# ─── Application Secrets (CRITICAL!) ────────────────────────────────────────
+# In production, use environment variables or a secrets manager.
+# Create application-prod.properties locally but NEVER commit it.
+application-prod.properties
+application-local.properties
+*.env
+.env
+
+# ─── Uploaded Files (resumes, documents) ────────────────────────────────────
+uploads/
+dev-uploads/
+
+# ─── Log Files ───────────────────────────────────────────────────────────────
+logs/
+*.log
+
+# ─── Spring Boot Packaged JARs ───────────────────────────────────────────────
+*.jar
+*.war
+
+# ─── Test Coverage Reports ───────────────────────────────────────────────────
+/target/site/jacoco/
+
+# ─── Temporary Files ─────────────────────────────────────────────────────────
+tmp/
+*.tmp
+*.bak
+*.swp
